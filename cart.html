@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart | FarmSetu India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">FS</span>
+      <span><strong>FarmSetu India</strong><small>Your cart</small></span>
+    </a>
+    <nav class="dashboard-nav">
+      <a href="customer.html">Customer</a>
+      <a href="summary.html">Summary</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-shell container">
+    <section class="panel fade-up">
+      <div class="panel-head">
+        <h2>Your cart</h2>
+        <span class="mini-badge">Transparent totals</span>
+      </div>
+      <div id="cartItems" class="list-wrap"></div>
+      <div class="totals-box">
+        <h3 id="cartTotal">Total: ₹0</h3>
+      </div>
+      <div class="action-row">
+        <button id="clearCartBtn" class="btn btn-danger">Clear cart</button>
+        <a href="summary.html" class="btn btn-primary">Go to summary</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

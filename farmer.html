@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Dashboard | FarmSetu India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">FS</span>
+      <span><strong>FarmSetu India</strong><small>Farmer dashboard</small></span>
+    </a>
+    <nav class="dashboard-nav">
+      <a href="index.html">Home</a>
+      <a href="customer.html">Customer</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-shell container">
+    <section class="dashboard-banner farmer-banner fade-up">
+      <div>
+        <span class="section-tag">Farmer panel</span>
+        <h1 id="welcomeFarmer">Welcome</h1>
+        <p>Add crops with simple fields. Large buttons and clear labels make it easier to use.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=900&q=80" alt="Indian farmer in field">
+    </section>
+
+    <section class="dashboard-grid">
+      <article class="panel fade-up">
+        <div class="panel-head">
+          <h2>Add a crop</h2>
+          <span class="mini-badge">Quick listing</span>
+        </div>
+        <form id="cropForm" class="big-form">
+          <label>Crop name</label>
+          <input type="text" id="cropName" placeholder="Tomato / Rice / Banana" required>
+
+          <label>Crop type</label>
+          <select id="cropType" required>
+            <option value="">Select type</option>
+            <option value="Vegetable">Vegetable</option>
+            <option value="Fruit">Fruit</option>
+            <option value="Grain">Grain</option>
+          </select>
+
+          <label>Quantity</label>
+          <input type="text" id="quantity" placeholder="100 kg" required>
+
+          <label>Farmer price (₹ per kg)</label>
+          <input type="number" id="farmerPrice" placeholder="18" required>
+
+          <label>Transport + maintenance (₹ per kg)</label>
+          <input type="number" id="extraCost" placeholder="4" required>
+
+          <label>Location</label>
+          <input type="text" id="location" placeholder="Madurai, Tamil Nadu" required>
+
+          <button class="btn btn-primary btn-full" type="submit">Add crop</button>
+        </form>
+        <div id="successMessage" class="status-msg"></div>
+      </article>
+
+      <article class="panel fade-up">
+        <div class="panel-head">
+          <h2>Your crop listings</h2>
+          <span class="mini-badge">Live demo</span>
+        </div>
+        <div id="farmerCropList" class="card-grid"></div>
+      </article>
+    </section>
+  </main>
+
+  <div class="chatbot">
+    <button id="chatToggle" class="chat-fab" aria-label="Open chat">💬</button>
+    <div id="chatBox" class="chat-panel hidden">
+      <div class="chat-top">FarmSetu Help</div>
+      <div id="chatMessages" class="chat-stream">
+        <div class="bot-msg">Vanakkam! Ask about crop listing, pricing, or transport.</div>
+      </div>
+      <div class="chat-row">
+        <input id="chatInput" type="text" placeholder="Ask something...">
+        <button id="sendChat">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Dashboard | FarmSetu India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">FS</span>
+      <span><strong>FarmSetu India</strong><small>Customer dashboard</small></span>
+    </a>
+    <nav class="dashboard-nav">
+      <a href="index.html">Home</a>
+      <a href="farmer.html">Farmer</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-shell container">
+    <section class="dashboard-banner customer-banner fade-up">
+      <div>
+        <span class="section-tag">Customer panel</span>
+        <h1 id="welcomeCustomer">Welcome</h1>
+        <p>View fresh crops, compare transparent prices, and add items to your cart.</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=900&q=80" alt="Fresh vegetables in market">
+    </section>
+
+    <section class="panel fade-up">
+      <div class="panel-head wrap">
+        <div>
+          <h2>Available crops</h2>
+          <p class="subtle">Big cards and simple filters for easy browsing</p>
+        </div>
+        <div class="filters">
+          <input id="searchInput" type="text" placeholder="Search crop...">
+          <select id="filterType">
+            <option value="all">All types</option>
+            <option value="Vegetable">Vegetable</option>
+            <option value="Fruit">Fruit</option>
+            <option value="Grain">Grain</option>
+          </select>
+        </div>
+      </div>
+      <div id="customerCropList" class="card-grid"></div>
+    </section>
+  </main>
+
+  <div class="chatbot">
+    <button id="chatToggle" class="chat-fab" aria-label="Open chat">💬</button>
+    <div id="chatBox" class="chat-panel hidden">
+      <div class="chat-top">FarmSetu Help</div>
+      <div id="chatMessages" class="chat-stream">
+        <div class="bot-msg">Hello! Ask about prices, buying, or cart details.</div>
+      </div>
+      <div class="chat-row">
+        <input id="chatInput" type="text" placeholder="Ask something...">
+        <button id="sendChat">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

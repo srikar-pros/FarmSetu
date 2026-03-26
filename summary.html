@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Summary | FarmSetu India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="dashboard-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">FS</span>
+      <span><strong>FarmSetu India</strong><small>Order summary</small></span>
+    </a>
+    <nav class="dashboard-nav">
+      <a href="customer.html">Customer</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-shell container">
+    <section class="panel fade-up">
+      <div class="panel-head">
+        <h2>Order summary</h2>
+        <span class="mini-badge">Fair price breakdown</span>
+      </div>
+      <div id="summaryItems" class="list-wrap"></div>
+      <div class="summary-card">
+        <p id="summaryFarmerTotal">Farmer Total: ₹0</p>
+        <p id="summaryLogisticsTotal">Transport + Maintenance: ₹0</p>
+        <h3 id="summaryGrandTotal">Grand Total: ₹0</h3>
+      </div>
+      <button id="placeOrderBtn" class="btn btn-primary">Place demo order</button>
+      <div id="orderPlacedMsg" class="status-msg"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
